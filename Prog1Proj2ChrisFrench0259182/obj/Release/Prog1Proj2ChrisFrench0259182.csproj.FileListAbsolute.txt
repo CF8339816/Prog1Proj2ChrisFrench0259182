@@ -1,0 +1,7 @@
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\bin\Release\Prog1Proj2ChrisFrench0259182.exe.config
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\bin\Release\Prog1Proj2ChrisFrench0259182.exe
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\bin\Release\Prog1Proj2ChrisFrench0259182.pdb
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\obj\Release\Prog1Proj2ChrisFrench0259182.csproj.AssemblyReference.cache
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\obj\Release\Prog1Proj2ChrisFrench0259182.csproj.CoreCompileInputs.cache
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\obj\Release\Prog1Proj2ChrisFrench0259182.exe
+C:\Users\w0259182\Documents\Prog1Proj2ChrisFrench0259182\Prog1Proj2ChrisFrench0259182\obj\Release\Prog1Proj2ChrisFrench0259182.pdb
